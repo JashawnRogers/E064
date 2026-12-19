@@ -1,4 +1,4 @@
 import math
 
-print("Hello, E064")
+print("Hello, E064!")
 print(math.sqrt(2))
